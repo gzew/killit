@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+test-server.js
+example.ts
+node_modules/
+.DS_Store
+*.log
